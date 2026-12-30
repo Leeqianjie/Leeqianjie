@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="12" viewBox="0 0 1000 12">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset=".55" stop-color="#111C3A"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#60A5FA"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes flow{to{stroke-dashoffset:-200}}
+.r{animation:rise .8s ease-out both} .p{animation:pulse 3s ease-in-out infinite} 
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect y="5" width="1000" height="2" fill="#3B82F6" fill-opacity=".35"/><path d="M0 6H1000" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-dasharray="60 140" style="animation:flow 3s linear infinite"/></svg>
