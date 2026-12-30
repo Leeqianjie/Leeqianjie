@@ -1,132 +1,223 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=My%20Portfolio&fontSize=50&fontColor=FFFFFF&fontAlignY=40" width="100%" />
+<!-- ====================================================== -->
+<!-- PREMIUM GITHUB PORTFOLIO | LEE QIAN JIE -->
+<!-- ====================================================== -->
 
-  <h2>Welcome to My GitHub Portfolio!</h2>
-  <p>Computer Science Student | Networks & Security</p>
-  <p>Universiti Teknologi Malaysia (UTM)</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,100:2563EB&height=230&section=header&text=LEE%20QIAN%20JIE&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20NETWORKS%20%26%20SECURITY&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=55&lines=Welcome+to+my+Digital+Portfolio!;Computer+Science+Student+at+UTM;Computer+Networks+%26+Security;Aspiring+Software+Engineer;Always+Learning.+Always+Building." alt="Typing Animation" />
+
+<br/>
+
+<a href="https://github.com/Leeqianjie">
+<img src="https://img.shields.io/badge/GitHub-LeeQianJie-0F172A?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/lee-qian-jie-536851445">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:Leeqianjie@graduate.utm.my">
+<img src="https://img.shields.io/badge/Email-Contact_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Leeqianjie&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge" />
+
 </div>
 
 ---
+
+<h2 align="center">👨‍💻 ABOUT ME</h2>
+
 <div align="center">
 
-# 👋 Hello, I'm Lee Qian Jie!
+<img src="images/profile.jpg" width="170" alt="Lee Qian Jie" />
 
-
-<img src="images/profile.jpg" width="180" height="180" style="border-radius: 50%;" alt="Lee Qian Jie Profile Picture">
+### Hello! I'm Lee Qian Jie 👋
 
 📍 Pontian, Johor, Malaysia 🇲🇾
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit_My_Profile-black?style=for-the-badge&logo=github)](https://github.com/Leeqianjie)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Me-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lee-qian-jie-536851445)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:Leeqianjie@graduate.utm.my)
+*Turning curiosity into knowledge and knowledge into technology.*
 
 </div>
 
+I'm currently pursuing a **Bachelor of Computer Science (Computer Networks and Security)** at **Universiti Teknologi Malaysia (UTM)**.
+
+My journey in technology started with the Physical Science Foundation programme at UTM SPACE. I am passionate about exploring the world of computing, developing programming skills, and understanding how technology can solve real-world problems.
+
+- 🎓 **Education:** Universiti Teknologi Malaysia (UTM)
+- 💻 **Specialisation:** Computer Networks and Security
+- 🚀 **Career Aspiration:** Software Engineer
+- 🌐 **Interests:** Software Development, Web Development and Cybersecurity
+- 🤝 **Strength:** Teamwork and collaborative development
+- 🎯 **Goal:** Build a stable career and contribute positively through technology.
+
 ---
 
-## 🙋 About Me
+<h2 align="center">⚡ TECHNICAL SKILLS</h2>
 
-My name is **Lee Qian Jie**, and I come from a small town called **Pontian, Johor, Malaysia** 🇲🇾.
+<div align="center">
 
-- 🎓 **Foundation:** Completed the Physical Science foundation programme at Universiti Teknologi Malaysia (UTM Space).
-- 💻 **Currently studying:** Bachelor of Computer Science (Computer Networks and Security) at Universiti Teknologi Malaysia (UTM).
-- 🎯 **Career Goal:** To obtain a stable career, continuously improve my technical skills, and contribute positively to the world.
+### Programming Languages
 
----
+<img src="https://skillicons.dev/icons?i=c,cpp,python,html,css&theme=dark" />
 
-## 🛠️ Skills
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=github,git,vscode&theme=dark" />
+
+</div>
+
+### 💡 Core Competencies
 
 | Skill | Description |
-|---|---|
+|:---|:---|
 | 👨‍💻 Programming Fundamentals | Proficient in core programming concepts. |
 | ⚡ Working Under Pressure | Able to stay focused and deliver work under tight deadlines. |
-| 🤝 Collaborative Software Development | Comfortable working in teams using shared codebases. |
+| 🤝 Collaborative Development | Comfortable working in teams using shared codebases. |
 
-### 💻 Technologies & Tools
+---
+
+<h2 align="center">🎯 AREAS OF INTEREST</h2>
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| 💻 Software Engineering | 🌐 Web Development |
+|:---:|:---:|
+| 🔐 Computer Networks & Security | 🧩 Specialised Technology Stacks |
+| 🤖 Artificial Intelligence | 🚀 Emerging Technologies |
 
 </div>
 
 ---
 
-## 💡 Interests
-
-- 🚀 Software Engineering
-- 🌐 Web Development
-- 🧩 Specialized Tech Stacks
-- 🔐 Computer Networks and Security
-
----
-
-## 📚 Learning Goals
-
-- ✅ Master advanced coding practices.
-- 🌍 Contribute to open-source projects.
-- 🏗️ Build scalable applications.
-- 🔐 Improve knowledge of cybersecurity and network technologies.
-
----
-
-## 🗂️ Projects
-
-Here are some of my projects and development experiences.
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <div align="center">
 
-### 📌 Project 1
+### 🎓 01 — NALI 2026
 
-**🎓 NALI 2026 – Human-AI Synergy in Pedagogy**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=3&section=header" width="80%" />
 
-A collection of my experiences and learning from NALI 2026, featuring five educational ICT projects, their innovations and the role of AI in education.
+**Human-AI Synergy in Pedagogy**
 
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Leeqianjie/A-visit-to-NALI-2026)
+Exploring educational ICT innovations and understanding how artificial intelligence and technology can enhance teaching and learning.
 
-### 📌 Project 2
+<a href="https://github.com/Leeqianjie/A-visit-to-NALI-2026">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-**🎤 Industry Talk – From Developer to CEO**
+<br/><br/>
 
-A summary of my industry talk assignment, including the webinar poster, key takeaways and personal reflections on technology and business.
+### 🎤 02 — INDUSTRY TALK
 
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Leeqianjie/Industry-Talk/blob/main/README.md)
+**From Developer to CEO – The Perfect Blend of Technology and Business**
 
-### 📌 Project 3
+Learning from industry professionals and exploring the relationship between technology, software development and business.
 
-**🖥️ PC Assembly Lab**
+<a href="https://github.com/Leeqianjie/Industry-Talk">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-A collection of photos and experiences from my PC Assembly Lab, where I learned to disassemble and reassemble a desktop computer and test its functionality.
+<br/><br/>
 
-[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Leeqianjie/PC-Assemble-Lab)
+### 🖥️ 03 — PC ASSEMBLY LAB
+
+**Computer Hardware and Practical Experience**
+
+Hands-on experience in disassembling and reassembling a desktop computer, identifying hardware components and testing computer functionality.
+
+<a href="https://github.com/Leeqianjie/PC-Assemble-Lab">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 📬 Connect With Me
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leeqianjie)
+### 📈 My GitHub Statistics
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Leeqianjie&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=2563EB&text_color=FFFFFF&rank_icon=github" />
 
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Leeqianjie@graduate.utm.my)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leeqianjie&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=FFFFFF" />
+
+### 🔥 Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Leeqianjie&theme=tokyonight&hide_border=true&background=0D1117&ring=2563EB&fire=38BDF8&currStreakLabel=38BDF8" />
+
+### 🏆 GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=Leeqianjie&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" />
+
+### 📅 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Leeqianjie&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
+<h2 align="center">🎓 EDUCATION & DEVELOPMENT</h2>
+
 <div align="center">
 
-⭐ **Thank you for visiting my portfolio!**
+**Universiti Teknologi Malaysia (UTM)**
 
-*Always learning, always building, always improving.*
+🎓 Bachelor of Computer Science
+
+*Computer Networks and Security*
+
+⬇️
+
+**UTM SPACE**
+
+📚 Physical Science Foundation Programme
+
+</div>
+
+### 🌱 My Learning Goals
+
+- [ ] Improve advanced programming and software development skills.
+- [ ] Build practical and scalable applications.
+- [ ] Explore cybersecurity and network technologies.
+- [ ] Contribute to open-source projects.
+- [ ] Expand my technical knowledge through continuous learning.
+
+---
+
+<h2 align="center">🤝 LET'S CONNECT</h2>
+
+<div align="center">
+
+I'm always interested in connecting with fellow students, developers and technology enthusiasts.
+
+<a href="https://github.com/Leeqianjie">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Repositories-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/lee-qian-jie-536851445">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:Leeqianjie@graduate.utm.my">
+<img src="https://img.shields.io/badge/Email-Send_Me_A_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### ✨ MY PERSONAL PHILOSOPHY
+
+*"Never stop learning, because life never stops teaching."*
+
+**Always Learning • Always Building • Always Improving**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F172A,100:020617&height=150&section=footer&animation=fadeIn" width="100%" />
 
 </div>
